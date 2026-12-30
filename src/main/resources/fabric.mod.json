@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"infernorealityx","version":"0.3.0","name":"INFERNO REALITY X",
+"environment":"client","entrypoints":{"client":["com.inferno.realityx.InfernoClient"]},
+"depends":{"fabricloader":">=0.20.1","minecraft":"~26.3","java":">=25","fabric-api":"*"}}
